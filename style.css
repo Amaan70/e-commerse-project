@@ -1,0 +1,47 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:black;
+    
+}
+
+/* Navbar links container */
+.navbar-links {
+    display: flex;
+    list-style: none;   /* remove bullets */
+    gap: 60px;
+
+}
+
+/* Links */
+.navbar-links li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    color:white;
+}
+
+/* Hover effect */
+.navbar-links li a:hover {
+    color: blue;
+}
+
+.btn.btn-secondary {
+    background:black;
+}
+.card{
+    display:flex;
+    justify-content:space-between;
+    margin:15px;
+    padding:15px;
+    border-radius:10px;
+    transition:0.3s ease;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+
+    
+}
+.card card-img-top {
+    height:200px;
+    object-fit:cover;
+}

@@ -1,0 +1,254 @@
+.bgimg {
+    height: 500px;
+    width: 100%;
+    background-image: url("images/divBack.jpg");
+    background-size: cover;
+    background-position: center;
+    position:relative;
+}
+
+body {
+    background-color:rgb(159, 152, 89);
+
+}
+.overlay-text {
+    color:rgb(9, 9, 8);
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+
+    z-index:1;
+
+}
+.overlay-text h2 {
+    font-size:60px;
+}
+.overlay-text p{
+    font-size:30px;
+}
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 30px;
+    background-color:#000;
+
+    
+   
+
+}
+.navbar-links {
+    display:flex;
+    gap:50px;
+    list-style:none;
+}
+.navbar-links li a {
+    margin-left:50px;
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+.navbar-links li a:hover{
+    color:orange;
+
+
+}
+.overlay-text h2:hover{
+    color:rgb(104, 11, 11);
+
+}
+.card {
+     width:260px;
+     background:white;
+     border-radius:12px;
+     padding:15px;
+     text-align:center;
+     box-shadow:0 4px 12px rgba(0,0,0,0.2)
+
+
+
+}
+.card img {
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    .bgimg {
+    height: 500px;
+    width: 100%;
+    background-image: url("images/divBack.jpg");
+    background-size: cover;
+    background-position: center;
+    position:relative;
+}
+
+body {
+    background-color:rgb(159, 152, 89);
+
+}
+.overlay-text {
+    color:rgb(9, 9, 8);
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+
+    z-index:1;
+
+}
+.overlay-text h2 {
+    font-size:60px;
+}
+.overlay-text p{
+    font-size:30px;
+}
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 30px;
+    background-color:#000;
+
+    
+   
+
+}
+.navbar-links {
+    display:flex;
+    gap:50px;
+    list-style:none;
+}
+.navbar-links li a {
+    margin-left:50px;
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+.navbar-links li a:hover{
+    color:orange;
+
+
+}
+.overlay-text h2:hover{
+    color:rgb(104, 11, 11);
+
+}
+.card {
+     width:260px;
+     background:white;
+     border-radius:12px;
+     padding:15px;
+     text-align:center;
+     box-shadow:0 4px 12px rgba(0,0,0,0.2)
+
+
+
+}
+.card img {
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.card:hover{
+    transform:translateY(-10%);
+    transition:0.3s
+}
+.featured  {
+    text-align:center;
+    font-size:30px;
+    font-family:sans-serif;
+}
+.products {
+    display:flex;
+    gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+padding:20px;
+}
+.btncart {
+    background-color:black;
+    color:white;
+    font-size:20px;
+    font-family:sans-serif;
+    font-style:italic;
+}
+.price {
+    font-size:20px;
+    color:rgb(0, 0, 0);
+    font-style:italic;
+   font-weight:bold;
+}
+.btncart:hover {
+    color:orange;
+}
+.logo img {
+    height:60px;
+    width:auto;
+}
+.footerimg {
+    background-image:url("images/pexels-jessbaileydesign-755992.jpg");
+      height: 500px;
+    width: 50%;
+    background-size: cover;
+    background-position: center;
+    position:relative;
+}
+}
+
+.card:hover{
+    transform:translateY(-10%);
+    transition:0.3s
+     transform: scale(1.1) rotate(5deg);
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+.featured  {
+    text-align:center;
+    font-size:30px;
+    font-family:sans-serif;
+}
+.products {
+    display:flex;
+    gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+padding:20px;
+}
+.btncart {
+    background-color:black;
+    color:white;
+    font-size:20px;
+    font-family:sans-serif;
+    font-style:italic;
+}
+.price {
+    font-size:20px;
+    color:rgb(0, 0, 0);
+    font-style:italic;
+   font-weight:bold;
+}
+.btncart:hover {
+    color:orange;
+}
+.logo img {
+    height:60px;
+    width:auto;
+}
+.footerimg {
+    background-image:url("images/pexels-jessbaileydesign-755992.jpg");
+      height: 500px;
+    width: 50%;
+    background-size: cover;
+    background-position: center;
+    position:relative;
+}
+.btncart:active {
+    transform: scale(0.95); /* button shrinks on click */
+    background-color:orange;
+    transition: 0.2s;
+}
